@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="The creative work of Khushi Bhavsar — art, design and technology."><title>Khushi Bhavsar — Creative Studio</title><link rel="stylesheet" href="styles.css"></head>
+<body><header class="site-header">
+<a href="#/" class="wordmark">Khushi<span>.</span> Bhavsar</a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu <span aria-hidden="true">☰</span></button>
+<nav id="site-nav" aria-label="Portfolio navigation">
+<a href="#/graphics">Graphic design</a><a href="#/content">Content creation</a><a href="#/video">Video editing</a><a href="#/digital">Digital art</a><a href="#/mockups">Merchandise</a><a href="#/traditional">Traditional art</a><a href="#/branding">Branding</a><a href="#/about" class="nav-about">About me ↗</a>
+</nav></header>
+<main id="app"></main>
+<template id="homepage">
+<section class="hero" aria-labelledby="page-title">
+<div class="intro">
+<div class="kicker">Creative portfolio</div>
+<h1 id="page-title">Welcome to<br> my <em>studio.</em></h1>
+<p>Hi, I'm Khushi! I’m a computer engineering student and creative who loves bringing ideas to life through art, design and technology.</p>
+<a href="#rooms" class="primary" id="explore">Explore my work <span aria-hidden="true">↘</span></a>
+<div class="note">A little glimpse into the things I love making.</div>
+</div>
+<div class="scene-shell">
+<div class="scene" aria-label="An interactive creative studio with seven clickable objects">
+<div class="floor" aria-hidden="true"></div><div class="pinboard" aria-hidden="true"></div><div class="shelf" aria-hidden="true"></div><div class="leg left"></div><div class="leg right"></div><div class="desk-front"></div><div class="desk"></div>
+<div class="secondframe" aria-hidden="true"><img data-art="traditional-art/painting-2.jpg" alt=""></div>
+<div class="lamp" aria-hidden="true"><div class="lamp-base"></div></div><div class="pencils" aria-hidden="true"><i></i><i></i><i></i></div>
+<button class="thing frame" data-room="traditional" aria-label="Explore traditional art"><img data-art="traditional-art/painting-1.jpg" alt="Khushi's mountain sunset painting"><span class="label">Traditional art</span></button>
+<button class="thing digital" data-room="digital" aria-label="Explore digital art"><div class="print"><img data-art="digital-art/art-4.jpg" alt="Digital portrait illustration"></div><div class="print"><img data-art="digital-art/art-6.jpg" alt="Digital coastal illustration"></div><span class="label">Digital art</span></button>
+<button class="thing brand" data-room="branding" aria-label="Explore branding"><img data-art="branding/wired-cover.jpg" alt="Music and learning magazine design"><img class="seal" data-art="branding/logo-shield.jpg" alt=""><span class="label">Branding</span></button>
+<button class="thing monitor" data-room="video" aria-label="Explore video editing"><img data-art="video-editing/thumb-2.jpg" alt="Girls Talk Under Twenty"><span class="label">Video editing</span></button>
+<button class="thing magazine" data-room="graphics" aria-label="Explore graphic design"><img data-art="graphic-design/page-1.jpg" alt="Breaking Down Barriers editorial illustration"><span class="label">Graphic design</span></button>
+<button class="thing phone" data-room="content" aria-label="Explore content creation"><img data-art="content-creation/post-3.jpg" alt="Youth Leadership Workshop social media post"><span class="label">Content creation</span></button>
+<button class="thing tote" data-room="mockups" aria-label="Explore merchandise"><span class="tote-body"><img data-art="digital-art/art-9.jpg" alt="Digital artwork on tote"></span><span class="label">Merchandise</span></button>
+<div class="window-light" aria-hidden="true"></div>
+</div>
+<div class="scene-caption"><span>✳ Click any object to explore</span><span>Illustrations & artwork by Khushi Bhavsar</span></div>
+</div>
+</section>
+<section class="directory" id="rooms" aria-label="Browse the studio">
+<button data-room="graphics">Graphic design <span>↗</span></button><button data-room="content">Content creation <span>↗</span></button><button data-room="video">Video editing <span>↗</span></button><button data-room="digital">Digital art <span>↗</span></button><button data-room="mockups">Merchandise <span>↗</span></button><button data-room="traditional">Traditional art <span>↗</span></button><button data-room="branding">Branding <span>↗</span></button>
+</section>
+</template>
+<footer class="site-footer"><span>Khushi Bhavsar · Art, design & technology</span><a href="https://khushibhavsar.github.io/">Engineering portfolio ↗</a></footer>
+<dialog id="room-dialog" aria-labelledby="room-title"><div class="dialog-body">
+<div class="dialog-img"><img id="room-image" alt=""></div><div class="dialog-text"><button class="close" aria-label="Close preview">×</button><span class="tool" id="room-tool"></span><h2 id="room-title"></h2><p id="room-description"></p><a class="primary" id="room-link" href="#/">Enter this room ↗</a></div></div></dialog>
+<dialog id="art-dialog" aria-labelledby="art-title"><div class="light-head"><div><h2 id="art-title"></h2><p id="art-meta"></p></div><button class="icon-button" id="close-art" aria-label="Close artwork">×</button></div><div class="light-stage"><img id="art-image" alt=""></div><div class="light-actions"><button id="prev-art" class="control">← Previous</button><label>Zoom <input type="range" id="art-zoom" min="1" max="2.5" step=".25" value="1"></label><button id="next-art" class="control">Next →</button></div></dialog>
+<script src="app.js" defer></script></body></html>
